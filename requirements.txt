@@ -1,0 +1,6 @@
+flask
+selenium
+requests
+beautifulsoup4
+pytesseract
+Pillow
